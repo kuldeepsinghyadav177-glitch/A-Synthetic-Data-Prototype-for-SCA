@@ -1,0 +1,28 @@
+PQC-LeakageLab — synthetic-data prototype
+================================================
+Traces: 1000 (500 per class approximately)
+Samples per trace: 200
+Significant samples after Bonferroni correction: 8
+Corrected p-value threshold: 2.500e-04
+ML test accuracy: 0.604
+ML test balanced accuracy: 0.604
+
+Confusion matrix (rows=true class, columns=predicted class):
+[[66 59]
+ [40 85]]
+
+Classification report:
+              precision    recall  f1-score   support
+
+           0      0.623     0.528     0.571       125
+           1      0.590     0.680     0.632       125
+
+    accuracy                          0.604       250
+   macro avg      0.606     0.604     0.602       250
+weighted avg      0.606     0.604     0.602       250
+
+
+INTERPRETATION CAUTION:
+These results come from simulated data with a deliberately inserted
+class-dependent signal. They do not quantify leakage from real PQC
+hardware, and classifier accuracy is not itself a physical leakage unit.
